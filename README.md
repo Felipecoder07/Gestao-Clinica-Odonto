@@ -59,14 +59,14 @@ Um exemplo prático é o prontuário eletrônico: não basta anexar um texto liv
 
 ```mermaid
 flowchart LR
-    Clinica[Recepção, Dentista e Admin] --> Painel[Frontend React + TypeScript]
-    SuperAdmin[Super Admin] --> Painel
-    Paciente[Paciente no celular] --> Painel
-    Painel --> API[API Node.js + Express + TypeScript]
-    API --> Prisma[Prisma ORM]
-    Prisma --> Banco[(PostgreSQL)]
-    API --> Arquivos[(Uploads de exames e assinaturas)]
-    API --> Swagger[Documentação Swagger /api-docs]
+    Clinica["Recepção, Dentista e Admin"] --> Painel["Frontend React + TypeScript"]
+    SuperAdmin["Super Admin"] --> Painel
+    Paciente["Paciente no celular"] --> Painel
+    Painel --> API["API Node.js + Express + TypeScript"]
+    API --> Prisma["Prisma ORM"]
+    Prisma --> Banco[("PostgreSQL")]
+    API --> Arquivos[("Uploads e Assinaturas")]
+    API --> Swagger["Swagger UI (/api-docs)"]
 ```
 
 O backend concentra autenticação, controle de acesso por clínica, regras de agendamento, prontuário, faturamento e administração global. O frontend em React reúne os layouts da clínica, a visão de Super Admin e as páginas públicas de confirmação e assinatura.
